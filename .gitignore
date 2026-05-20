@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.local
+.env.production
+*.pem
+node_modules/
+.next/
+.DS_Store
+*.retry

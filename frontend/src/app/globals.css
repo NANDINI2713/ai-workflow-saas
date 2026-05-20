@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.react-flow__node { font-family: inherit; }
+.react-flow__edge-path { stroke: #4f6ef7; stroke-width: 2; }
+* { box-sizing: border-box; }

@@ -1,0 +1,15 @@
+- hosts: ec2
+  become: yes
+  tasks:
+    - name: Install Docker
+      apt:
+        name: [docker.io, docker-compose]
+        update_cache: yes
+    - name: Copy app files
+      copy:
+        src: ../
+        dest: /opt/app/
+    - name: Start services
+      command: docker-compose up -d
+      args:
+        chdir: /opt/app
